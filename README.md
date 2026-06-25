@@ -1,4 +1,4 @@
-# FinServe  
+# FinServe  💸
 CA: 4SE7Bsby4HRGRsNBoXUFWmisQ61n7WJqBKoAM2TQqVxx
 
 A personal finance tracker you can talk to. Log spending and income in plain English, browse your ledger, and see charts — all in one clean dashboard.
