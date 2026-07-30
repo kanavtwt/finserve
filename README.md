@@ -1,5 +1,5 @@
 # FinServe  💸
-CA: 4SE7Bsby4HRGRsNBoXUFWmisQ61n7WJqBKoAM2TQqVxx
+CA: 0x40266650ca11d75d46c4ccf3e7fe381e3103d71e
 
 A personal finance tracker you can talk to. Log spending and income in plain English, browse your ledger, and see charts — all in one clean dashboard.
 
